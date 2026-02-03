@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#e389a1" />
+  <meta name="description" content="A tiny Valentine page — just for you." />
+  <title>Be My Valentine? 💘</title>
+
+  <!-- Optional cute font (safe to remove if you want offline-only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <div class="pill">
+        <span class="dot"></span>
+        <span id="subtitle">made with love</span>
+      </div>
+    </header>
+
+    <section class="card" aria-live="polite">
+      <!-- SCREEN 1 -->
+      <div id="screen-question" class="screen screen--active">
+        <div class="photo">
+          <img src="./assets/photo.jpg" alt="Our photo" />
+          <div class="photo__shine" aria-hidden="true"></div>
+        </div>
+
+        <h1 class="title">Will you be my Valentine?</h1>
+        <p class="hint" id="hint">
+          I have something sweet to ask you 💜
+        </p>
+
+        <div class="btnRow" id="btnRow">
+          <button id="yesBtn" class="btn btn--yes" type="button">
+            Yes 💖
+          </button>
+
+          <button id="noBtn" class="btn btn--no" type="button">
+            No 🙈
+          </button>
+        </div>
+
+        <p class="micro">
+          Tip: try to click “No”… if you can 😉
+        </p>
+      </div>
+
+      <!-- SCREEN 2 -->
+      <div id="screen-yes" class="screen">
+        <div class="bigHeart" aria-hidden="true">💘</div>
+        <h2 class="title title--small" id="yesTitle">Yay! You said yes!</h2>
+        <p class="hint" id="yesText">
+          I can’t wait to celebrate with you ✨
+        </p>
+
+        <div class="actions">
+          <button id="copyBtn" class="btn btn--ghost" type="button">Copy this link 🔗</button>
+          <button id="restartBtn" class="btn btn--no" type="button">Replay</button>
+        </div>
+
+        <p class="micro micro--muted">
+          (This page is yours — customize names/messages in <code>script.js</code>.)
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>💗</span>
+      <span class="footer__text">Happy Valentine’s</span>
+      <span>💗</span>
+    </footer>
+  </main>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
